@@ -127,3 +127,70 @@
 {"t":1798614425390,"k":"Sky sUSDS|SDAI|stable-lending","apr":1.25,"liq":1}
 {"t":1798614425390,"k":"Sky sUSDS|STUSDS|stable-lending","apr":12.37,"liq":1}
 {"t":1798614425390,"k":"Ethena|SUSDE|delta-neutral","apr":4.9082,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|BTC|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ETH|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|SOL|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|AVAX|funding-rate","apr":-11.2889,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|BNB|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|LTC|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|DOGE|funding-rate","apr":9.932,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|SUI|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|kPEPE|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|LINK|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|XRP|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|AAVE|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|WLD|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|TRX|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|UNI|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ZRO|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|BANANA|funding-rate","apr":-36.1934,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ADA|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|NEAR|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|JUP|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ONDO|funding-rate","apr":-10.53,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|STRK|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|TAO|funding-rate","apr":5.0465,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ETHFI|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ENA|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|GRASS|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ALGO|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|HYPE|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|FARTCOIN|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|TRUMP|funding-rate","apr":4.6349,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|VVV|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|PAXG|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|PUMP|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|XPL|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|WLFI|funding-rate","apr":8.8006,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ASTER|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|ZEC|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|MON|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|MEGA|funding-rate","apr":73.8838,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|CC|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|AERO|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|LIT|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|XMR|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|GRAM|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|CASHCAT|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|PONS|funding-rate","apr":10.95,"liq":1}
+{"t":1798642790534,"k":"Hyperliquid|USELESS|funding-rate","apr":24.3267,"liq":1}
+{"t":1798642790534,"k":"Aave v3|USDE|stable-lending","apr":0.0641,"liq":1}
+{"t":1798642790534,"k":"Aave v3|USDT|stable-lending","apr":3.175,"liq":1}
+{"t":1798642790534,"k":"Aave v3|USDC|stable-lending","apr":3.4568,"liq":1}
+{"t":1798642790534,"k":"Aave v3|USDE|stable-lending","apr":0.0046,"liq":1}
+{"t":1798642790534,"k":"Aave v3|SGHO|stable-lending","apr":4.41,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|SIRLOINUSDC|stable-lending","apr":5.4193,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|USDE|stable-lending","apr":4.75,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|SENPYUSDMAIN|stable-lending","apr":5.0845,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|STEAKUSDC|stable-lending","apr":4.4802,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|USDE|stable-lending","apr":4.75,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|GTUSDCP|stable-lending","apr":4.4799,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|GTUSDCP|stable-lending","apr":4.4799,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|GPYUSDSE|stable-lending","apr":7.3423,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|GROVE-STEAKUSDC|stable-lending","apr":4.4804,"liq":1}
+{"t":1798642790534,"k":"Morpho Blue|ARCUSDC|stable-lending","apr":0.0861,"liq":1}
+{"t":1798642790534,"k":"Sky sUSDS|SUSDS|stable-lending","apr":3.8,"liq":1}
+{"t":1798642790534,"k":"Sky sUSDS|SUSDS|stable-lending","apr":3.8,"liq":1}
+{"t":1798642790534,"k":"Sky sUSDS|SDAI|stable-lending","apr":1.25,"liq":1}
+{"t":1798642790534,"k":"Sky sUSDS|STUSDS|stable-lending","apr":12.1,"liq":1}
+{"t":1798642790534,"k":"Ethena|SUSDE|delta-neutral","apr":4.9841,"liq":1}
